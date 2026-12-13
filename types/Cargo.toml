@@ -1,0 +1,11 @@
+[package]
+name = "mailbox-watch-types"
+description = "Types shared by the Golem mailbox watcher and the agents that receive its batches"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+golem-rust = { workspace = true }
+jiff = { workspace = true }
+serde = { workspace = true }

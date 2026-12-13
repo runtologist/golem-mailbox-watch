@@ -1,0 +1,50 @@
+# Schema for IDEA:
+# $schema: https://schema.golem.cloud/app/golem/2.0.0-dev.1/golem.schema.json
+# Schema for vscode-yaml:
+# yaml-language-server: $schema=https://schema.golem.cloud/app/golem/2.0.0-dev.1/golem.schema.json
+
+# Field reference: https://learn.golem.cloud/app-manifest#field-reference
+# Creating HTTP APIs: https://learn.golem.cloud/invoke/making-custom-apis
+
+packages:
+  mailbox-watch:
+    path: ../..
+manifestVersion: 2.0.0
+
+app: mail-receiver-example
+
+version:
+  git:
+    tagPattern: "v*"
+    hashFallback: true
+    staticFallback: "v0.0.0"
+
+environments:
+  local:
+    server: local
+    componentPresets: debug
+    version:
+      git:
+        allowDirty: true
+  cloud:
+    server: cloud
+    componentPresets: release
+    deployment:
+      versionCheck: true
+agents:
+  MailboxWatch:
+    initialCard:
+      lowerBound:
+        positive:
+          - "env(?agent) @ ?agent : read : GOLEM_AGENT_ID"
+          - "env(?agent) @ ?agent : read : GOLEM_AGENT_TYPE"
+          - "config(?agent) @ ?agent : read : *"
+          - "secret(?env) @ ?agent : hold : password"
+          - "secret(?env) @ ?agent : reveal : password"
+          - "network() @ ?agent : connect : localhost:3993"
+          - "agent(?env/mail-receiver-example:receiver/MailInbox(*)) @ ?agent : invoke : *"
+          - "agent(?env/mailbox-watch:watcher/MailboxWatch(*)) @ ?agent : invoke : tick"
+components:
+  mail-receiver-example:receiver:
+    dir: ""
+    templates: rust

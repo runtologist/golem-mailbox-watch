@@ -1,0 +1,24 @@
+Content-Type: multipart/alternative;
+ boundary="===============5898802997849320963=="
+MIME-Version: 1.0
+From: Bob Sender <bob@example.com>
+To: alice@example.com
+Subject: Fixture alternative
+Message-ID: <alternative@fixtures.example>
+Date: Sun, 13 Dec 2026 10:00:00 +0000
+
+--===============5898802997849320963==
+Content-Type: text/plain; charset="utf-8"
+MIME-Version: 1.0
+Content-Transfer-Encoding: base64
+
+SGVsbG8gaW4gcGxhaW4gdGV4dC4K
+
+--===============5898802997849320963==
+Content-Type: text/html; charset="utf-8"
+MIME-Version: 1.0
+Content-Transfer-Encoding: base64
+
+PHA+SGVsbG8gaW4gPGI+SFRNTDwvYj4uPC9wPgo=
+
+--===============5898802997849320963==--

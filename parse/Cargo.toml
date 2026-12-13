@@ -1,0 +1,10 @@
+[package]
+name = "mailbox-watch-parse"
+description = "MIME parsing for the Golem mailbox watcher"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+mail-parser = { version = "1.0.5", features = ["full_encoding"] }
+mailbox-watch-types = { workspace = true }

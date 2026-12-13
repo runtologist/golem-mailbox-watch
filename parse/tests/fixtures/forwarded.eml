@@ -1,0 +1,31 @@
+Content-Type: multipart/mixed; boundary="===============8759742659444561497=="
+MIME-Version: 1.0
+From: Bob Sender <bob@example.com>
+To: alice@example.com
+Subject: Fixture forwarded
+Message-ID: <forwarded@fixtures.example>
+Date: Sun, 13 Dec 2026 10:00:00 +0000
+
+--===============8759742659444561497==
+Content-Type: text/plain; charset="utf-8"
+MIME-Version: 1.0
+Content-Transfer-Encoding: base64
+
+U2VlIHRoZSBmb3J3YXJkZWQgbWFpbC4K
+
+--===============8759742659444561497==
+Content-Type: message/rfc822
+MIME-Version: 1.0
+
+Content-Type: text/plain; charset="utf-8"
+MIME-Version: 1.0
+Content-Transfer-Encoding: base64
+From: Bob Sender <bob@example.com>
+To: alice@example.com
+Subject: Fixture inner
+Message-ID: <inner@fixtures.example>
+Date: Sun, 13 Dec 2026 10:00:00 +0000
+
+VGhlIG9yaWdpbmFsIG1lc3NhZ2UuCg==
+
+--===============8759742659444561497==--

@@ -1,0 +1,10 @@
+Content-Type: text/plain; charset="shift_jis"
+MIME-Version: 1.0
+Content-Transfer-Encoding: base64
+From: Bob Sender <bob@example.com>
+To: alice@example.com
+Subject: Fixture sjis
+Message-ID: <sjis@fixtures.example>
+Date: Sun, 13 Dec 2026 10:00:00 +0000
+
+grGC8YLJgr+CzZCiikUK

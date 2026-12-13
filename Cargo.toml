@@ -1,0 +1,27 @@
+[workspace]
+resolver = "3"
+members = ["parse", "types", "watcher"]
+exclude = ["examples/receiver"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "Apache-2.0"
+
+[workspace.dependencies]
+golem-rust = { git = "https://github.com/golemcloud/golem", rev = "8645afcc4d1f0a2c061679ef32cf852b3fc07d06", features = ["export_golem_agentic"] }
+jiff = { version = "1", features = ["serde"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+log = { version = "0.4.29", features = ["kv"] }
+mailbox-watch-parse = { path = "parse" }
+mailbox-watch-types = { path = "types" }
+
+[profile.release]
+opt-level = "s"
+lto = true
+strip = "symbols"
+
+# golem-rust builds its WIT bindings with the Golem wit-bindgen fork.
+[patch.crates-io]
+wit-bindgen = { git = "https://github.com/golemcloud/wit-bindgen", rev = "d3b26c17256b958ef02094ef2a2e90f9fcec46e2", version = "=0.63.0" }

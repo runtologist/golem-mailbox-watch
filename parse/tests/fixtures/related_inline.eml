@@ -1,0 +1,27 @@
+Content-Type: multipart/related;
+ boundary="===============1210196481065845901=="
+MIME-Version: 1.0
+From: Bob Sender <bob@example.com>
+To: alice@example.com
+Subject: Fixture related_inline
+Message-ID: <related_inline@fixtures.example>
+Date: Sun, 13 Dec 2026 10:00:00 +0000
+
+--===============1210196481065845901==
+Content-Type: text/html; charset="utf-8"
+MIME-Version: 1.0
+Content-Transfer-Encoding: base64
+
+PHA+TG9nbzogPGltZyBzcmM9ImNpZDpsb2dvQHgiPjwvcD4K
+
+--===============1210196481065845901==
+Content-Type: image/png
+MIME-Version: 1.0
+Content-Transfer-Encoding: base64
+Content-ID: <logo@x>
+Content-Disposition: inline; filename="logo.png"
+
+iVBORw0KGgoAAQIDBAUGBwgJCgsMDQ4PEBESExQVFhcYGRobHB0eHyAhIiMkJSYnKCkqKywtLi8w
+MTIzNDU2Nzg5Ojs8PT4/
+
+--===============1210196481065845901==--

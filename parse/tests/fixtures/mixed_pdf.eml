@@ -1,0 +1,42 @@
+Content-Type: multipart/mixed; boundary="===============3183192679541906678=="
+MIME-Version: 1.0
+From: Bob Sender <bob@example.com>
+To: alice@example.com
+Subject: Fixture mixed_pdf
+Message-ID: <mixed_pdf@fixtures.example>
+Date: Sun, 13 Dec 2026 10:00:00 +0000
+
+--===============3183192679541906678==
+Content-Type: multipart/alternative;
+ boundary="===============7508268654573937315=="
+MIME-Version: 1.0
+
+--===============7508268654573937315==
+Content-Type: text/plain; charset="utf-8"
+MIME-Version: 1.0
+Content-Transfer-Encoding: base64
+
+SGVsbG8gaW4gcGxhaW4gdGV4dC4K
+
+--===============7508268654573937315==
+Content-Type: text/html; charset="utf-8"
+MIME-Version: 1.0
+Content-Transfer-Encoding: base64
+
+PHA+SGVsbG8gaW4gPGI+SFRNTDwvYj4uPC9wPgo=
+
+--===============7508268654573937315==--
+
+--===============3183192679541906678==
+Content-Type: application/pdf
+MIME-Version: 1.0
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="report.pdf"
+
+JVBERi0xLjQKAAECAwQFBgcICQoLDA0ODxAREhMUFRYXGBkaGxwdHh8gISIjJCUmJygpKissLS4v
+MDEyMzQ1Njc4OTo7PD0+P0BBQkNERUZHSElKS0xNTk9QUVJTVFVWV1hZWltcXV5fYGFiY2RlZmdo
+aWprbG1ub3BxcnN0dXZ3eHl6e3x9fn+AgYKDhIWGh4iJiouMjY6PkJGSk5SVlpeYmZqbnJ2en6Ch
+oqOkpaanqKmqq6ytrq+wsbKztLW2t7i5uru8vb6/wMHCw8TFxsfIycrLzM3Oz9DR0tPU1dbX2Nna
+29zd3t/g4eLj5OXm5+jp6uvs7e7v8PHy8/T19vf4+fr7/P3+/wolJUVPRgo=
+
+--===============3183192679541906678==--

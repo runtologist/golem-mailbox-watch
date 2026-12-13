@@ -1,0 +1,22 @@
+[package]
+name = "mail_receiver_example_receiver"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+crate-type = ["cdylib"]
+path = "src/lib.rs"
+
+[dependencies]
+golem-rust = { git = "https://github.com/golemcloud/golem", rev = "8645afcc4d1f0a2c061679ef32cf852b3fc07d06", features = ["export_golem_agentic"] }
+mailbox-watch-types = { path = "../../types" }
+
+[profile.release]
+opt-level = "s"
+lto = true
+strip = "symbols"
+
+[patch.crates-io]
+wit-bindgen = { git = "https://github.com/golemcloud/wit-bindgen", rev = "d3b26c17256b958ef02094ef2a2e90f9fcec46e2", version = "=0.63.0" }
+
+[workspace]

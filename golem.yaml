@@ -1,0 +1,38 @@
+# Schema for IDEA:
+# $schema: https://schema.golem.cloud/app/golem/2.0.0-dev.1/golem.schema.json
+# Schema for vscode-yaml:
+# yaml-language-server: $schema=https://schema.golem.cloud/app/golem/2.0.0-dev.1/golem.schema.json
+
+# Field reference: https://learn.golem.cloud/app-manifest#field-reference
+# Creating HTTP APIs: https://learn.golem.cloud/invoke/making-custom-apis
+
+manifestVersion: 2.0.0
+
+app: mailbox-watch
+
+package:
+  name: mailbox-watch
+  version: 0.1.0
+
+version:
+  git:
+    tagPattern: "v*"
+    hashFallback: true
+    staticFallback: "v0.0.0"
+
+environments:
+  local:
+    server: local
+    componentPresets: debug
+    version:
+      git:
+        allowDirty: true
+  cloud:
+    server: cloud
+    componentPresets: release
+    deployment:
+      versionCheck: true
+components:
+  mailbox-watch:watcher:
+    dir: watcher
+    templates: rust

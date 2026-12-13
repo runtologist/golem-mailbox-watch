@@ -1,0 +1,28 @@
+Content-Type: multipart/mixed; boundary="===============3224630820858393221=="
+MIME-Version: 1.0
+From: Bob Sender <bob@example.com>
+To: alice@example.com
+Subject: Fixture rfc2231
+Message-ID: <rfc2231@fixtures.example>
+Date: Sun, 13 Dec 2026 10:00:00 +0000
+
+--===============3224630820858393221==
+Content-Type: text/plain; charset="utf-8"
+MIME-Version: 1.0
+Content-Transfer-Encoding: base64
+
+UmF0ZXMgYXR0YWNoZWQuCg==
+
+--===============3224630820858393221==
+Content-Type: application/pdf
+MIME-Version: 1.0
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename*=utf-8''%E2%82%AC%20rates.pdf
+
+JVBERi0xLjQKAAECAwQFBgcICQoLDA0ODxAREhMUFRYXGBkaGxwdHh8gISIjJCUmJygpKissLS4v
+MDEyMzQ1Njc4OTo7PD0+P0BBQkNERUZHSElKS0xNTk9QUVJTVFVWV1hZWltcXV5fYGFiY2RlZmdo
+aWprbG1ub3BxcnN0dXZ3eHl6e3x9fn+AgYKDhIWGh4iJiouMjY6PkJGSk5SVlpeYmZqbnJ2en6Ch
+oqOkpaanqKmqq6ytrq+wsbKztLW2t7i5uru8vb6/wMHCw8TFxsfIycrLzM3Oz9DR0tPU1dbX2Nna
+29zd3t/g4eLj5OXm5+jp6uvs7e7v8PHy8/T19vf4+fr7/P3+/wolJUVPRgo=
+
+--===============3224630820858393221==--
